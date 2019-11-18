@@ -61,8 +61,13 @@ switch pivote: case 0 : Escoger (pivoteX, pivoteY, pivoteZ) como esquina inferio
 Muestra tablas comparativas del consumo de recursos de memoria y tiempo.
 
 ## 7. Conclusiones y Trabajos Futuros: 
-Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico
+•	Impacto global	: El impacto global, es un poco regular, ya que el algoritmo no es que sea tan revolucionario, solo es una solución intermedia y un poco óptima, por lo que a nivel global, no cambia mucho las cosas, solo mejora los conocimientos y es un punto de partida para desarrollar una solución más eficiente y mas eficaz. De cierta forma esta solución mejora tanto en términos ambientales, económicos  y sociales a las empresas y personas.						
+•	Impacto ambiental: Teniendo en cuenta que es una solución parcial y se asemeja mucho a la exacta, tenemos una eficiencia energetica en los sistemas de cómputo, menos consumo de energía, lo que conlleva a un ahorro de energía y menos riesgo para el planeta
+•	Impacto económico: Actúa de forma positiva en cuanto a las empresas, que ya no gastarán tanto en máquinas super avanzadas, o quizá en empleados, pero afecta de manera negativa también a las personas despedidas, o personas que dejarán de desarrollar las máquinas avanzadas.
+•	Impacto social: Esta solución podría conllevar a la realización de mejoras en un futuro, por lo que tiene un impacto social grande, ya que varias personas están esmeradas en encontrar solución 100% exacta a este problema, por lo que generará un gran movimiento de masas para seguir mejorando estos algoritmos parciales
 
-## 8. Conclusiones (Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos)
+
+## 8. Conclusiones 
+Para el desarrollo de este proyecto se tuvo que pensar mucho en la forma de desarrollarlo, desde leer heurísticas hasta tener que buscar soluciones mucho más avanzadas, si bien es cierto, no existe solución 100% efectiva para este problema. Para soluciones pequeñas no es tan dificil su solución, por lo que su el hardware en ese caso no es tan importante, sin embargo, para soluciones con mucho más datos, se necesita hardware muy potente, ya que se verán muchos más estados, también depende mucho de los datos ingresados. La ventaja de usar backtracking es que puedes ver cada estado que puede generar cada rectángulo y en cierta forma encontrarás una solución, y básicamente probarás cada combinación hasta encontrar la que resuelva el problema (usa brute force en muchos casos). Pero la desventaja significativa es esa misma, que se usan muchos recursos para probar todas las soluciones y encontrar una, se podría mejorar con Threads, ya que de esa forma sería un poco más rápida la tarea de buscar los lugares perfectos para posicionar los rectángulos. La ventaja de usar Greedy es que ayuda a que el backtracking no realice tantas operaciones, lo que mejora de cierta forma su eficiencia, pero sigue sin encontrar una solución exacta.
 ## 9. Anexos
 10. Bibliografía
