@@ -2,9 +2,9 @@
 
 Integrantes:
 
-Brandon Alegría Vivanco - u201615131 
-Joaquín Aguirre Peralta - u201620285 
-Alexander Moisés Meléndez Ríos - u201815920
+* Brandon Alegría Vivanco - u201615131 
+* Joaquín Aguirre Peralta - u201620285 
+* Alexander Moisés Meléndez Ríos - u201815920
 
 Profesor: Luis Canaval Sección: CC41
 
@@ -25,9 +25,11 @@ Profesor: Luis Canaval Sección: CC41
 1. Introducción
 
 La tecnología ha avanzado mucho gracias a la ciencia, este proceso se logra cada vez mas rápido y a grandes pasos por los nuevos descubrimientos e investigaciones que se hacen alrededor del mundo. Uno de los campos que se beneficia de los resultados de la tecnología, es el comercio. Por otro lado, cabe mencionar que existen constantes y crecientes necesidades que van surgiendo sistemáticamente por pedido de la gente, los cuales deben ser saciados mayormente por las empresas. Para poder transportar la mayor cantidad de productos en el menor espacio posible, se acude a las empresas de logística, las cuales comúnmente afrontan situaciones de empaquetamiento en 3 dimensiones. En este trabajo se dará una propuesta para resolver dicho problema; se diseñarán distintos algoritmos basados en la temática el curso de Complejidad Algorítmica para poder resolver el problema del empaquetamiento en 3 dimensiones.
+
 2. Objetivo del Estudiante (Student Outcome)
 
 Con este proyecto se buscará aplicar los principios enseñados en el curso de Complejidad Algorítmica. Se emplearán los conocimientos sobre programación y el uso de diversos algoritmos que satisfacer los requisitos propuestos. De la misma manera se le asignarán tareas equitativas a cada estudiante, el cual deberá informarse sobre un algoritmo distinto al de sus compañeros de trabajo, para que todos participen en las tareas de este proyecto y logren el objetivo deseado.
+
 3. Estado del Arte: De los algoritmos revisados para el trabajo
 
 Se han estado investigado el uso algoritmos basados en heurísticas de prioridad y otras heurísticas ligadas al empaquetamiento en 2d como en 3d. Dado que éste un problema que no tiene una solución 100% eficiente, lo que se busca es tratar de encontrar una solución aproximada lo más eficiente posible. Sin embargo no es totalmente efectiva, por otro lado puede ayudar a manejar y poner un punto de partida al mejoramiento e implementación de nuevas soluciones de este tipo de problemas.
