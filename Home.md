@@ -1,21 +1,25 @@
-TRABAJO FINAL COMPLEJIDAD ALGORÍTMICA
+# TRABAJO FINAL COMPLEJIDAD ALGORÍTMICA
+
 Integrantes:
 
-Brandon Alegría Vivanco - u201615131 Joaquín Aguirre Peralta - u201620285 Alexander Moisés Meléndez Ríos - u201815920
+Brandon Alegría Vivanco - u201615131 
+Joaquín Aguirre Peralta - u201620285 
+Alexander Moisés Meléndez Ríos - u201815920
 
 Profesor: Luis Canaval Sección: CC41
-Índice
 
-    Introducción
-    Objetivo del Estudiante (Student Outcome)
-    Estado del Arte
-    Aporte
-    Diseño de Aplicativo para Pruebas
-    Validación de Resultados y Discusión
-    Conclusiones y Trabajos Futuros
-    Conclusiones
-    Anexos
-    Bibliografía
+## Índice
+
+*     Introducción
+*     Objetivo del Estudiante (Student Outcome)
+*     Estado del Arte
+*     Aporte
+*     Diseño de Aplicativo para Pruebas
+*     Validación de Resultados y Discusión
+*     Conclusiones y Trabajos Futuros
+*     Conclusiones
+*     Anexos
+*     Bibliografía
 
 • Cubrir totalmente los puntos 1 al 4 del informe y adicionalmente el pseudocódigo de los métodos a utilizar.
 1. Introducción
